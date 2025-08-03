@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "635794103591",
+    "project_id": "fake-store-7d8d1",
+    "storage_bucket": "fake-store-7d8d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635794103591:android:41a04e2e09405a7746dd02",
+        "android_client_info": {
+          "package_name": "com.example.fake_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTuSh7yOUQIo1uhDhvTIZDdbc9eko8xM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
